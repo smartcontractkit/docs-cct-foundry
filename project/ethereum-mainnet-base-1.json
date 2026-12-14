@@ -1,0 +1,25 @@
+{
+  "addresses": {
+    "active": {
+      "token": "0x03bd1FEB4B9BE3D968D2CFf39422da310a8B2f31",
+      "tokenPool": "0xe3DA422e0752DE84925A6483E124C5BcD71c3CdE"
+    },
+    "deployments": {
+      "USD3_BurnMintTokenPool_2.0.0": "0xe3DA422e0752DE84925A6483E124C5BcD71c3CdE",
+      "USD3_Token": "0x03bd1FEB4B9BE3D968D2CFf39422da310a8B2f31"
+    }
+  },
+  "lanes": {
+    "ethereum-mainnet": {
+      "capacity": "5000000000000",
+      "inbound": {
+        "capacity": "5500000000000",
+        "rate": "27500000"
+      },
+      "rate": "25000000",
+      "remoteSelector": "5009297550715157269"
+    }
+  },
+  "roles": {},
+  "schema": 3
+}

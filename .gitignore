@@ -46,6 +46,9 @@ history
 # team-shared source of truth (see docs/deployed-addresses.md).
 project/*.json
 !project/ethereum-testnet-sepolia.example.json
+# USD3 (this fork): the mainnet stores are the tracked source of truth for the Ethereum-Base deployment.
+!project/ethereum-mainnet.json
+!project/ethereum-mainnet-base-1.json
 project/zz-scratch-*.json
 project/local-*.json
 # Token-group subdirectories (project/<group>/<selectorName>.json) - same policy as the flat files

@@ -1,0 +1,27 @@
+{
+  "addresses": {
+    "active": {
+      "lockBox": "0xa035105cB2fb830DA1FF77eCb24B1B9d3e650855",
+      "token": "0x056B269Eb1f75477a8666ae8C7fE01b64dD55eCc",
+      "tokenPool": "0xdeba6Bd02fA37180113C2820beFC85Da8911599A"
+    },
+    "deployments": {
+      "USD3_LockBox": "0xa035105cB2fb830DA1FF77eCb24B1B9d3e650855",
+      "USD3_LockReleaseTokenPool_2.0.0": "0xdeba6Bd02fA37180113C2820beFC85Da8911599A",
+      "USD3_Token": "0x056B269Eb1f75477a8666ae8C7fE01b64dD55eCc"
+    }
+  },
+  "lanes": {
+    "ethereum-mainnet-base-1": {
+      "capacity": "5000000000000",
+      "inbound": {
+        "capacity": "5500000000000",
+        "rate": "27500000"
+      },
+      "rate": "25000000",
+      "remoteSelector": "15971525489660198786"
+    }
+  },
+  "roles": {},
+  "schema": 3
+}

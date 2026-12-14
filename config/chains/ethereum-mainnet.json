@@ -1,0 +1,26 @@
+{
+  "ccip": {
+    "feeQuoter": "0x93669Cf8EabE869687544De34B453063fb23Bb69",
+    "feeTokens": [
+      "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "0x40D16FC0246aD3160Ccc09B8D0D3A2cD28aE6C2f"
+    ],
+    "link": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+    "registryModuleOwnerCustom": "0x4855174E9479E211337832E109E7721d43A4CA64",
+    "rmnProxy": "0x411dE17f12D1A34ecC7F45f49844626267c75e81",
+    "router": "0x80226fc0Ee2b096224EeAc085Bb9a8cba1146f7D",
+    "tokenAdminRegistry": "0xb22764f98dD05c789929716D677382Df22C05Cb6",
+    "tokenPoolFactory": "0x3d8E30F9d31316C2870d93FAc6bDBF5deE23A274"
+  },
+  "chainFamily": "evm",
+  "chainId": "1",
+  "chainNameIdentifier": "ETHEREUM_MAINNET",
+  "chainSelector": "5009297550715157269",
+  "displayName": "Ethereum Mainnet",
+  "environment": "mainnet",
+  "explorerUrl": "https://etherscan.io",
+  "name": "ethereum-mainnet",
+  "nativeCurrencySymbol": "ETH",
+  "rpcEnv": "ETHEREUM_MAINNET_RPC_URL"
+}
